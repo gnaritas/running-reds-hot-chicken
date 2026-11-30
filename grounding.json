@@ -1,0 +1,21 @@
+{
+  "site": "running-reds-hot-chicken",
+  "built": "2026-11-30",
+  "claims": [
+    {"fact": "Business name: Running Red's Hot Chicken - Lincoln", "source": "Facebook Page intro (logged-out) https://www.facebook.com/profile.php?id=61592924033159 + Google Maps place card pid ChIJjUbeBtW5locRzDz38_iU, read 2026-11-30"},
+    {"fact": "Halal hot chicken restaurant, casual dining; intro copy 'Not Your Neighbor's Hot Chicken.' and 'bringing a whole new level of heat, & flavor'; category Halal Restaurant", "source": "own FB Page intro (logged-out) 2026-11-30"},
+    {"fact": "Internet zone for gamers + podcast station", "source": "chilichili.net (JournalStar syndication) https://www.chilichili.net/509492 2026-11-30 + FB intro"},
+    {"fact": "Founder RaShawn Nelson, father of Nebraska Cornhuskers RB Mekhi Nelson", "source": "chilichili.net/509492 2026-11-30; wisevoter syndication of Lincoln Journal Star 2026-11-30"},
+    {"fact": "Pledged a percentage of sales to Lincoln youth sports", "source": "chilichili.net/509492 2026-11-30"},
+    {"fact": "Hopes to expand the brand across Nebraska", "source": "chilichili.net/509492 2026-11-30"},
+    {"fact": "Address 5955 N 27th St, Suite 200, Lincoln, NE 68521; occupies the former A Taste of Louisiana space", "source": "FB Page intro (street + suite) 2026-11-30; chilichili.net/509492 (building); Nominatim/OSM geocode 2026-11-30 (suite-level lat/lon 40.8742661,-96.6825333 + postal code 68521)"},
+    {"fact": "Phone (402) 261-3432", "source": "own FB Page intro + GBP place card (phone match), 2026-11-30"},
+    {"fact": "Email info@runningredshotchicken.com", "source": "own FB Page intro (logged-out) 2026-11-30 (re-rendered verification this run)"},
+    {"fact": "Soft open with a limited menu for ~two weeks while the complete menu rolls out", "source": "owner IG post https://www.instagram.com/p/DgUKjgXxzEc/ ('SOFT OPENING... LIMITED MENU... next two weeks'); press timeline note (soft-opened with limited menu) chilichili.net/509492"},
+    {"fact": "Soft-opening plates: #3 Red's Fry Formation — loaded fries, chopped hot chicken, signature sauce, seasoning; #4 Red's Mac Blitz — creamy loaded mac & cheese, crispy chopped hot chicken, signature sauce; #7 Red's Play Action — loaded fries + loaded mac mixed in one platter", "source": "owner IG post https://www.instagram.com/p/DgUKjgXxzEc/ 2026-11-30"},
+    {"fact": "Slogan 'Nebraska Knows Hot Chicken'", "source": "owner IG post https://www.instagram.com/p/DgUKjgXxzEc/ caption"},
+    {"fact": "Opened Thanksgiving week (late November 2026); owner 'FINALLY OPEN' post dated Thu 2026-11-26 10:47", "source": "FB page post (rendered 2026-11-30) + press 2026-11-30"},
+    {"fact": "Instagram @runningredslincoln; Facebook Page facebook.com/61592924033159", "source": "instagram.com post og:title 'Running Red's Hot Chicken Lincoln (@runningredslincoln)' 2026-11-30; FB Page URL"},
+    {"fact": "No live own-brand website: runningredshotchicken.com is owner-held (Google Workspace MX + SPF prove the shop email runs on it) but answers only the Wix ConnectYourDomain 404 error page; runningreds.com registered 2017 (NameBright/HugeDomains squatter); handle-stems (runningredslincoln.com, prefix stems) unregistered; GBP website field empty; brand SERP shows press + socials only", "source": "RDAP Verisign sweep 2026-11-30 + HTTP curls (Chrome UA) 2026-11-30 + dig MX/SPF 2026-11-30 + GBP embed pid + brand SERP 2026-11-30"}
+  ]
+}

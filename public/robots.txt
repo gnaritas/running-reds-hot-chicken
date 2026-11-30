@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /open
+Disallow: /pixel.gif
+
+Sitemap: https://running-reds-hot-chicken-demo.up.railway.app/sitemap.xml
