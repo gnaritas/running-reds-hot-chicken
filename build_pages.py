@@ -216,7 +216,7 @@ PLATE_CARDS = "\n".join(
 
 
 def page(title, desc, path, body, current, extra_ld=None, out="index.html"):
-    html = head(title, desc, path, extra_ld) + "\n<body>\n" + nav(current) + "\n" + body + "\n" + footer() + "\n</body>\n</html>\n"
+    html = head(title, desc, path, extra_ld) + '\n<body>\n<a class="skip" href="#main">Skip to content</a>\n' + nav(current) + '\n<main id="main">\n' + body + "\n</main>\n" + footer() + "\n</body>\n</html>\n"
     open(os.path.join(PUB, out), "w", encoding="utf-8").write(html)
 
 

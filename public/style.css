@@ -7,6 +7,9 @@
   --body:system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:9;background:var(--gold);color:var(--ink);
+  padding:10px 16px;border-radius:8px}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--body);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
@@ -42,8 +45,12 @@ nav.main a.call{color:var(--gold)}
 .ctarow{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
 .btn{display:inline-block;background:var(--red);color:#fff;font-family:var(--varsity);font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:13px 22px;border-radius:8px;border:2px solid var(--red);text-align:center}
 .btn:hover{background:var(--red-deep);border-color:var(--red-deep)}
-.btn.ghost{background:transparent;color:var(--cream);border-color:#6a7080}
-.btn.ghost:hover{border-color:var(--cream);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{border-color:var(--red);color:var(--red-deep)}
+section.zone .btn.ghost{color:var(--cream);border-color:#8b93a3}
+section.zone .btn.ghost:hover{border-color:var(--cream);color:#fff}
+section.hero .btn.ghost{color:var(--cream);border-color:#8b93a3}
+section.hero .btn.ghost:hover{border-color:var(--cream);color:#fff}
 .btn.dark{background:var(--ink);border-color:var(--ink)}
 .hero .note{margin-top:16px;font-size:.95rem;color:#aeb3bd}
 .tag{display:inline-block;background:var(--ink2);border:1px solid var(--dkline);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--gold);margin:0 8px 8px 0}

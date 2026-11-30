@@ -1,0 +1,74 @@
+{
+ "contact_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "- The \"TALK TO THE SHOP\" text is not aligned with \"CONTACT & DIRECTIONS\" or the introductory paragraph below it. It is shifted slightly to the left.\n- The placeholder text \"however you want the reply\" in the \"Email or phone\" input field is cut off horizontally.\n- The \"Pages\" column in the footer has inconsistent line spacing between \"Soft-Opening Menu\" and \"Nashville-Style, Cooked Halal\". The space between \"Soft-Opening Menu\" and the next line is slightly larger.\n- The \"Find Us\" column in the footer has inconsistent line spacing, with a smaller gap between \"Get directions\" and \"Instagram @runningredslincoln\" compared to the gap between \"Instagram @runningredslincoln\" and \"Facebook\".\n- The final copyright line at the bottom of the page has \"Privacy\" partially obscured by a dark background area that does not extend fully to the right edge of the text.\n\nVERDICT: DEFECTS"
+ },
+ "contact_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Here are the visual and layout defects identified in the screenshot:\n\n1.  **Header Navigation:** The \"(402) 261-3432\" phone number in the header is partially cut off at the bottom.\n2.  **Breadcrumbs:** The \"Home - Contact\" breadcrumb text has uneven spacing around the dash.\n3.  **Main Content Text:** The descriptive text \"Call, email, or send the form \u2014 whatever's fastest. Soft-opening questions, big groups, and anything else all land the same place.\" has inconsistent line spacing, particularly between the first and second lines, and the text itself appears slightly clipped at the top of the characters.\n4.  **Send a Message Section - Input Fields:** The width of the input fields (\"First name is fine\" and \"however you want the reply\") is inconsistent with the width of the main \"SEND A MESSAGE\" section heading and the \"Message\" textarea. The input fields are slightly wider than the heading.\n5.  **Send a Message Section - Textarea:** The \"Message\" textarea has a resize handle that is visible, which can sometimes be considered a UI defect on a polished website if not intentionally designed to be shown.\n6.  **Contact Information - \"Follow\" Section:** The text \"Instagram @runningredslincoln .\" has an extra period at the end that is not consistent with \"Facebook\" which does not have one. This is a minor textual inconsistency.\n7.  **Google Maps Embed:** The Google Maps embed area is blank/grey, indicating it failed to load or is a placeholder in the screenshot.\n8.  **Footer - Main Address:** The address \"5955 N 27th St, Suite 200 Lincoln, NE 68521\" is presented as a single block of text rather than being properly formatted into separate lines for readability (e.g., Street, City, State Zip).\n9.  **Footer - Copyright:** The copyright text \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska \u00b7 Privacy\" wraps awkwardly, with \"\u00b7 Privacy\" on its own line, creating an uneven layout.\n\nVERDICT: DEFECTS"
+ },
+ "hot-chicken_desktop.png": {
+  "verdict": "VERDICT: CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "hot-chicken_mobile.png": {
+  "verdict": "VERDICT: MAP-BLANK",
+  "text": "The large block of grey in the \"GET TO THE TABLE FIRST\" section, under \"FOLLOW\", appears to be a blank map embed tile.\n\nVERDICT: MAP-BLANK"
+ },
+ "index_desktop.png": {
+  "verdict": "VERDICT: CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "index_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "1.  **Low contrast text**: The \"CALL (402) 261-3432\" ghost button text in the hero section is very difficult to read against the dark background.\n2.  **Overlapping elements**: The \"CALL (402) 261-3432\" ghost button in the hero section is visually overlapped by the \"Limited menu, full menu rolling out\" and \"5955 N 27th St \u00b7 Ste 200\" rounded text boxes.\n3.  **Uneven margins/spacing**: There is inconsistent spacing between the \"More Than a Chicken Spot\" title and the content cards that follow it. The top margin of the first card (\"Internet Zone for Gamers\") is noticeably larger than the margin of the second card (\"Podcast Station\").\n4.  **Clipped text**: In the footer, the \"Privacy\" text in the copyright line is slightly clipped on its right side.\n\nVERDICT: DEFECTS"
+ },
+ "internet-zone_desktop.png": {
+  "verdict": "VERDICT: MAP-BLANK",
+  "text": "- The Google Maps embed area appears as a blank grey rectangle.\n\nVERDICT: MAP-BLANK"
+ },
+ "internet-zone_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "- In the header, the \"Running Red's\" logo overlaps with \"Hot Chicken\".\n- The \"Internet Zone\" navigation item is highlighted, but the text is partially clipped on the left side by the dark background box.\n- The footer has inconsistent vertical spacing between the copyright line and the \"Privacy\" link.\n- In the footer, the \"2026 Running Red's Hot Chicken\" text is slightly too close to the left edge compared to the \"Lincoln, Nebraska\" and \"Privacy\" lines, indicating a potential alignment issue with the multi-line text block.\n\nVERDICT: DEFECTS"
+ },
+ "menu_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "- In the \"RED'S PLAY ACTION\" section, the number \"#7\" is visually misaligned with the text, appearing to overlap slightly with \"PLAY ACTION\".\n- The decorative line to the left of \"Soft opening means a short menu done well...\" text is too short, not extending to the full height of the paragraph.\n\nVERDICT: DEFECTS"
+ },
+ "menu_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "There is a visible horizontal red line below the \"Contact\" and \"(402) 261-3432\" links that is not aligned with the \"Menu\" and \"Hot Chicken\" links above it. It creates an uneven visual break in the navigation.\n\nVERDICT: DEFECTS"
+ },
+ "notfound_desktop.png": {
+  "verdict": "VERDICT: CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "notfound_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "- The navigation items \"Menu\", \"Hot Chicken\", \"Internet Zone\", \"The Story\", and \"Contact\" are unevenly spaced. Some have more space between them than others, which makes them look misaligned.\n- The phone number \"(402) 261-3432\" in the header is partially cut off on the right side.\n- The \"HOME\" button has uneven padding around the text, specifically, the left padding is significantly larger than the right padding.\n- In the footer, the \"Pages\" section:\n    - \"Nashville-Style, Cooked Halal\" is too close to \"Soft-Opening Menu\", with minimal line spacing compared to other items.\n    - \"Internet Zone & Podcast Station\" is significantly closer to \"The Story\" than the other items.\n- In the footer, the copyright text \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska\" has a large and inconsistent space between \"Nebraska\" and \"\u00b7 Privacy\" on the next line, indicating a potential layout issue or awkward line break.\n\nVERDICT: DEFECTS"
+ },
+ "privacy_desktop.png": {
+  "verdict": "VERDICT: CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "privacy_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "The telephone number \"(402) 261-3432\" in the header is not aligned with the other navigation links; it is shifted to the right.\n\nVERDICT: DEFECTS"
+ },
+ "thanks_desktop.png": {
+  "verdict": "VERDICT: CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "thanks_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "The \"Internet Zone\" text in the header is cut off.\nThe phone number \"(402) 261-3432\" in the header is cut off.\nThe \"MESSAGE SENT \u2014 THANKS!\" text is slightly cut off at the right edge.\nThe text for \"Internet Zone & Podcast Station\" in the footer is cut off.\n\nVERDICT: DEFECTS"
+ },
+ "the-story_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "The phone number \"(402) 261-3432\" in the header is not aligned with the other navigation items; it is slightly higher.\nVERDICT: DEFECTS"
+ },
+ "the-story_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Here are the visual and layout defects identified in the provided screenshot:\n\n1.  **Header alignment:** The text \"Menu Hot Chicken Internet Zone\" and \"The Story Contact (402) 261-3432\" in the header are not aligned to a common left or right edge, nor are they centrally aligned. They appear to be arbitrarily spaced.\n2.  **Uneven margins/spacing:** In the header, the spacing between \"Menu,\" \"Hot Chicken,\" and \"Internet Zone\" is inconsistent. The spacing between \"The Story\" button and \"Contact\" is also different from the spacing between \"Contact\" and the phone number.\n3.  **Inconsistent widths (buttons):** The \"TASTE THE PLATES\" and \"GET DIRECTIONS\" buttons have different widths, which is visually jarring and suggests a lack of consistent button styling.\n4.  **Misaligned text in list:** In the section with the bullet points (2026, %, NB, 12), the text content \"Opened Thanksgiving week, Lincoln NE\", \"A share of sales pledged to Lincoln youth sports\", \"Expansion plans across the state of Nebraska\", and \"Founder is the father of Huskers RB Mekhi Nelson\" are not consistently aligned with each other. For example, \"Lincoln NE\" starts further left than \"Lincoln youth sports\".\n5.  **Text overflow/wrapping:** In the footer, the copyright line \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska \u00b7 Privacy\" is split into two lines where \"\u00b7 Privacy\" wraps to the next line. While line wrapping is generally allowed, this particular break point seems odd and could potentially be a layout defect if the container width is not adequately handling the text.\n\nVERDICT: DEFECTS"
+ }
+}

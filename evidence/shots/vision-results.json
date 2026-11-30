@@ -1,0 +1,74 @@
+{
+ "contact_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "SECTION: Main Content Area (Contact & Directions)\nWHAT IS WRONG: The sentence \"Call, email, or send the form \u2014 whatever's fastest. Soft-opening questions, big groups, and anything else all land the same place.\" has inconsistent line spacing. The first line has a smaller line height compared to the following lines.\n\nSECTION: Footer\nWHAT IS WRONG: The text \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska \u00b7 Privacy\" is garbled, showing an unnecessary space between \"Red's\" and \"Hot\", and no spaces between \"Chicken\" and \"\u00b7\", and between \"Nebraska\" and \"\u00b7\".\n\nVERDICT: DEFECTS"
+ },
+ "contact_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Here's a list of visual and layout defects found in the provided screenshot:\n\n**Header:**\n*   The \"Hot Chicken\" link is too close to \"Internet Zone,\" and \"Internet Zone\" is too close to \"Contact,\" resulting in uneven spacing between navigation links.\n*   The red line separating the top and bottom navigation bars is not full-width; it stops short on the left.\n\n**Contact & Directions (Hero Section):**\n*   The paragraph text (\"Call, email, or send the form \u2014 whatever's fastest. Soft-opening questions, big groups, and anything else all land the same place.\") has uneven line spacing, particularly between the first and second lines.\n\n**Running Red's Hot Chicken - Lincoln (Contact Info Section):**\n*   The Instagram and Facebook links (\"Instagram @runningredslincoln . Facebook\") are too close together and could benefit from a proper bullet or more distinct spacing. The dot between them is unusual.\n\n**Footer:**\n*   The \"Pages\" heading is too close to the \"Contact & Directions\" link above it.\n*   The \"Find Us\" heading is too close to the \"Facebook\" link below it.\n*   The copyright text at the very bottom has uneven line spacing.\n\nVERDICT: DEFECTS"
+ },
+ "hot-chicken_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "HEADER: The phone number \"(402) 261-3432\" in the header is not aligned with the other menu items. It is noticeably higher.\nFOOTER: The \"Privacy\" link in the copyright section of the footer is too close to \"Nebraska\" and appears as one word \"Nebraska \u00b7Privacy\".\n\nVERDICT: DEFECTS"
+ },
+ "hot-chicken_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "**\"Get To The Table First\" section - Contact Information (Running Red's Hot Chicken)**\n* The word \"LINCOLN\" is missing its second 'N'. It appears as \"LINCOL\".\n\n**\"Get To The Table First\" section - Google Maps Embed**\n* The Google Maps embed is completely blank/grey.\n\nVERDICT: DEFECTS"
+ },
+ "index_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "More Than A Chicken Spot: The two grey boxes are different widths. The \"Podcast Station\" box is wider than the \"Internet Zone For Gamers\" box.\nVERDICT: DEFECTS"
+ },
+ "index_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Hero Section: The number \"5955 N 27th St, Ste 200\" is misaligned to the left of the button and the rest of the content.\nLeading the Soft Opening Section: The number \"#7\" overlaps the border of its content card.\nCome Taste It In Person Section: The \"Get directions\" link is not centered under the Address.\nCome Taste It In Person Section: The \"info@runningredshotchicken.com\" email address is not centered under the Email label.\nCome Taste It In Person Section: The \"Facebook\" link is not aligned with the \"Instagram\" link.\nFooter: The copyright text \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska \u00b7 Privacy\" is split into two lines with an uneven wrap.\n\nVERDICT: DEFECTS"
+ },
+ "internet-zone_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Global: The entire screenshot has a washed-out, muted color palette that makes it appear faded. The red in the logo and buttons is not vibrant.\nHeader: The active navigation item \"Internet Zone\" and the phone number \"(402) 261-3432\" are a very faint orange/red that is barely visible against the dark background, making them hard to read.\nBuilt for the Whole Crew section: The button text \"WHO'S BEHIND IT?\" is extremely faint and almost invisible against its background.\nFooter: The copyright text \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska \u00b7 Privacy\" is hard to read due to its very faint color against the dark background.\n\nVERDICT: DEFECTS"
+ },
+ "internet-zone_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Main Navigation: \"Internet Zone\" button is clipped on the right.\nFooter - Find Us: \"Instagram @runningredslincoln\" is not aligned with \"Get directions\" and \"Facebook.\"\n\nVERDICT: DEFECTS"
+ },
+ "menu_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Header: \"Contact\" text overlaps with the phone number \"(402) 261-3432\".\nLoaded Plates: In the \"RED'S PLAY ACTION\" section, the number \"7\" overlaps with the text \"RED'S PLAY ACTION\".\nVERDICT: DEFECTS"
+ },
+ "menu_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "- **Header Navigation:** \"Internet Zone\" and \"(402) 261-3432\" are on different baselines than the surrounding navigation items, causing misalignment.\n- **Button below \"ORDER NOW - SEE PLATES\":** The \"CALL (402) 261-3432\" button is nearly entirely transparent, making it unreadable and appear broken.\n\nVERDICT: DEFECTS"
+ },
+ "notfound_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Footer: The \"HOME\" button on the 404 page is not aligned with the \"SOFT-OPENING MENU\" button, it appears lighter in color and without a clear border. This is a button on the 404 page, not in the footer itself.\nVERDICT: DEFECTS"
+ },
+ "notfound_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Header Navigation: \"Internet Zone\" and \"(402) 261-3432\" are clipped/cut off due to insufficient horizontal space.\nFooter Section (Copyright): The text \"Lincoln, Nebraska\" and \"Privacy\" in the copyright line are not aligned and wrap awkwardly, with \"Privacy\" appearing on a separate line but not centered or correctly positioned relative to the rest of the text.\n\nVERDICT: DEFECTS"
+ },
+ "privacy_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Footer: The text \"Internet Zone & Podcast Station\" in the \"Pages\" column is too long and overflows its intended width, causing it to wrap to the next line. This creates uneven line heights and breaks the visual alignment with the other single-line menu items in that column.\nVERDICT: DEFECTS"
+ },
+ "privacy_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "HEADER: The \"Lincoln\" text is slightly cut off at the right edge, causing the 'n' to be clipped.\nHEADER: The \"Internet Zone\" text is slightly cut off at the right edge, causing the 'e' to be clipped.\nPRIVACY CONTENT: The email address \"info@runningredshotchicken.com\" in the \"YOUR SAY\" section is overflowing its container and wraps onto the next line, breaking the word \"runningredshotchicken.com\" in the middle.\nFOOTER - Contact Information: The email address \"info@runningredshotchicken.com\" is overflowing its container and is cut off at the right edge, without wrapping.\nFOOTER - Pages: \"Nashville-Style, Cooked Halal\" is overflowing its container and wraps onto the next line without a clear break.\nFOOTER - Pages: \"Internet Zone & Podcast Station\" is overflowing its container and wraps onto the next line without a clear break.\nFOOTER - Find Us: \"Instagram @runningredslincoln\" is overflowing its container and is cut off at the right edge, without wrapping.\n\nVERDICT: DEFECTS"
+ },
+ "thanks_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Footer: The copyright text \"\u00a9 2026 Running Red's Hot Chicken - Lincoln, Nebraska - Privacy\" has inconsistent spacing with a larger gap before \"Lincoln\" and \"Privacy\" compared to the rest of the text.\n\nVERDICT: DEFECTS"
+ },
+ "thanks_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "HEADER: The right-most navigation item \"Internet Zone\" is clipped, showing \"Internet Zone\" but cutting off some characters like the 'e'.\nHEADER: The phone number \"(402) 261-3432\" is clipped on the right side.\nBODY: The contact email \"info@runningredshotchicken.com\" is overflowing and line-wrapping in an awkward way, causing \"chicken.com\" to appear on the next line by itself, creating uneven spacing and a dangling word.\nFOOTER - PAGES SECTION: \"Internet Zone & Podcast Station\" is truncated, with \"Station\" being clipped.\nFOOTER - COPYRIGHT: The copyright text is split into two lines where \"Lincoln, Nebraska\" wraps awkwardly, and \"Privacy\" is centered below it, leading to uneven spacing and alignment issues.\n\nVERDICT: DEFECTS"
+ },
+ "the-story_desktop.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "**Header:**\n* The phone number \"(402) 261-3432\" overlaps with the \"Contact\" navigation item.\n\n**Main Content - \"THE NAME BEHIND THE HEAT\" section:**\n* The two buttons \"TASTE THE PLATES\" and \"GET DIRECTIONS\" are misaligned vertically; \"TASTE THE PLATES\" is higher than \"GET DIRECTIONS\".\n\n**Footer:**\n* The bottom copyright text \"\u00a9 2026 Running Red's Hot Chicken \u00b7 Lincoln, Nebraska \u00b7 Privacy\" is slightly shifted to the right, creating uneven left margin compared to the content above it in the footer.\n\nVERDICT: DEFECTS"
+ },
+ "the-story_mobile.png": {
+  "verdict": "VERDICT: DEFECTS",
+  "text": "Header: The top navigation menu items (\"Menu\", \"Hot Chicken\", \"Internet Zone\") have uneven spacing between them.\nHeader: The \"The Story\" button and the \"Contact\" text are not vertically aligned with the phone number.\nMain Content: The button \"GET DIRECTIONS\" is very faded, making it nearly illegible.\nMain Content: The numbered list has inconsistent spacing between the red numbers/symbols and the text. For example, \"2026\" is very close to \"Opened Thanksgiving week...\", while \"%\" has more space.\nFooter: The text \"Running Red's Hot Chicken\" in the footer is left-aligned, but the address and contact information directly below it are indented slightly to the right, creating a misaligned column.\nFooter: The copyright line has \"Privacy\" on a new line, but not center-aligned with the copyright text above it, creating an awkward split.\n\nVERDICT: DEFECTS"
+ }
+}
