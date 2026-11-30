@@ -1,0 +1,13 @@
+# DEPLOY — Running Red's Hot Chicken (Lincoln NE)
+
+- Slug: running-reds-hot-chicken | Card: t_c3435c22 | Built: 2026-11-30
+- Live demo: https://running-reds-hot-chicken-demo.up.railway.app (noindex/nofollow demo hosts)
+- Railway: service `running-reds-hot-chicken` (d851332d-222f-478c-b7c6-7be0c114bc4f) co-hosted inside dead-shell project "honeyspell-cafe" (5be9a2cb-4597-48ed-9368-e8fb587aa71b) — account project cap workaround; teardown = serviceDelete only, never project delete. Domain id eb395717-f800-48d8-875e-906a25027f17. Deployments: f2ed6b14 (v1), ad20d586 (skip-link fix), final = ghost-contrast CSS rebuild 2026-11-30 (md5 parity live==local proven).
+- GitHub: https://github.com/gnaritas/running-reds-hot-chicken (public, no secrets)
+- Stack: Python 3.9-safe build_pages.py (9 pages + sitemap/robots/404/thanks) → static public/ served by Node server.js (PORT 8080), contact form → Brevo HTTP API relay → lane inbox jarvis+websites@onsmalltalk.com (MAIL_TO env), funnel lines canon: `OPEN/CLICK/CONTACT {json}` with URLSearchParams token parse; pixel GET /open?t=<token> 200 image/gif 43B; UTM click logging proven (`"c":"running-reds-hot-chicken-t1"`).
+- Vars: BREVO_API_KEY (relay key, [REDACTED] — set via railway variable), MAIL_TO=jarvis+websites@onsmalltalk.com.
+- Gates final: check_facts OK (12 files) · _verify.py PASS fails=[] warns=[] (max page weight 18.2 KB, 9 pages) · render_sweep 9 routes × desktop/mobile PASS overflow 0 · vision adjudication PASS (per-shot battery + native-res sign-offs CLEAN; 2 real defects found+fixed same card: ghost-button contrast light sections 15:1 + hero sections 15:1, all 22 ghosts measured OK).
+- Funnel probe receipts (2026-11-30): /healthz ok; OPEN rr-probe-1130; CLICK running-reds-hot-chicken-t1; CONTACT ok queued; relay mail rr-relay-1130 landed in lane inbox (MAILSENT proven).
+- Pitch: t1 sent 2026-11-30 16:35 CST v7 arm; msg-id <179607810627.89477.16570332207357820520@onsmalltalk.com>; registry line 11556; pilot row pending (v7/brand_new); t2 seat t_85556b91 parked SCHEDULED_UNTIL=2026-12-07T07:30-06:00.
+- Shop facts source: grounding.json (FB Page intro + GBP embed + Lincoln Journal Star opening coverage 11-30). Owner RaShawn; 5955 N 27th St Ste 200 Lincoln NE 68521; (402) 261-3432; opened 2026-11-26; halal hot chicken + internet zone + podcast station. Hours/menu prices omitted from copy (not verified).
+- Lane db: deploy+service rows recorded via sites_agency_state.py; export+verify IDENTICAL 2026-11-30.
